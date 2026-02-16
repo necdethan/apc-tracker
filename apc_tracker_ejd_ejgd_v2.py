@@ -1,5 +1,3 @@
-cd ~/apc-tracker
-cat > apc_tracker_ejd_ejgd_v2.py << 'PY'
 import os
 import sqlite3
 from datetime import datetime, date
@@ -483,4 +481,3 @@ class App(tk.Tk):
 if __name__ == "__main__":
     app = App()
     app.mainloop()
-PY
